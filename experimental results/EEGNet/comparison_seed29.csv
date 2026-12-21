@@ -1,0 +1,4 @@
+﻿Model,Acc. (%),Pre. (%),Rec. (%),F1 (%),Params (M),FLOPs (G),Time (ms),Selected epoch,Folder
+EEGNet,99.6283,99.5968,99.6914,99.6415,0.00562,0.003537472,0.4259,59,D:\Robot_arm\LSTM\results\Comparison_4class_seed29_20261216\EEGNet_4class_20261216_155711
+DBFENet,98.1413,98.1308,98.2855,98.2013,15.511722,0.8295936,2.998,27,D:\Robot_arm\LSTM\results\Comparison_4class_seed29_20261216\DBFENet_4class_20261216_155555
+eegnetnewk,85.5019,86.7696,85.7194,85.3307,0.002036,0.002770304,0.5188,60,D:\Robot_arm\LSTM\results\eegnetnewk_4class_20261216_162554
